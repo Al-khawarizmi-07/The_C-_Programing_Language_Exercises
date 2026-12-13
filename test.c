@@ -3,10 +3,9 @@
 
 
 int main() {
-  signed char testMachineSign = 'a';
-  signed int test = testMachineSign;
-  printf("%d", testMachineSign);
-  printf("%d", test);
+  float subscripts[10] = {1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10};
+  
+  printf("%f", subscripts[1]);
 
   return 0;
 }
