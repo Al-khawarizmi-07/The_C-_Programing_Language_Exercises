@@ -3,10 +3,11 @@
 
 
 int main() {
-  float subscripts[10] = {1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10};
-  
-  printf("%d", '\277');
-  printf("Hello " "World");
+  char character = 0b11111111;
+  int integer = 9.9F;
 
+  printf("size of char : %d\n", sizeof(char));
+  printf("%d\n", character);
+  printf("%u\n", character);
   return 0;
 }
