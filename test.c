@@ -9,7 +9,7 @@ int main() {
   printf("\n\tConversion between Integers: \n");
   printf("\t\t-Between only signed integers:\n");
   printf("\t\t\t-Between same size:\n");
-  printf("\t\t\t\t-Negative values");
-  printf("\t\t\t\t\t char to char | short int to short int | int to int | long int to long int | long long int to long long int");
+  printf("\t\t\t\t-Negative values:\n");
+  printf("\t\t\t\t\t char To char \n\t\t\t\t\t short int To short int \n\t\t\t\t\t int to int \n\t\t\t\t\t long int To long int \n\t\t\t\t\t long long int To long long int\n");
   return 0;
 }
