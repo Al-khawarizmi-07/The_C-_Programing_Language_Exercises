@@ -4,7 +4,7 @@
 
 int main() {
   printf("Conversions:\n");
-  printf("-Between only integers \n-between only floats \n-between only integers and floats\n");
+  printf("-Between only integers \n-Between only floats \n-Between only integers and floats\n");
   printf("Conversion between Integers: \n");
   return 0;
 }
