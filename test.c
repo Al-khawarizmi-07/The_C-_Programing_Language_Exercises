@@ -58,6 +58,20 @@ int main() {
   printf("-long long int To long long int\n");
   addTabs(6);
   printf(">only copy the bits to the other variables\n");
+  addTabs(3);
+  printf("-Between diffirent size:\n");
+  addTabs(4);
+  printf("-Narrower to Wider:\n");
+  addTabs(5);
+  printf("-Positive Values:\n");
+  addTabs(6);
+  printf("-char to short int\n");
+  addTabs(7);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB");
+  addTabs(5);
+  printf("-Negative Values:\n");
+  addTabs(4);
+  printf("-Wider to Narrower:\n");
 
   return 0;
 }
