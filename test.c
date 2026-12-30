@@ -740,6 +740,53 @@ int main() {
   addTabs(7);
   printf(">only copy the bits to the other variables\n");
 
+  addTabs(4);
+  printf("-Different Size: \n");
+  addTabs(5);
+  printf("-Narrower to Wider\n");
+  
+  addTabs(6);
+  printf("-Positive Values (MSB 0):\n");
+  addTabs(7);
+  printf("- unsigned char to short int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned char to int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned char to long int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned char to long long int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned short int to int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned short int to long int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned short int to long long int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned int to long int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned int to long long int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
+  addTabs(7);
+  printf("- unsigned long int to long long int:\n");
+  addTabs(8);
+  printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 0 for the rest bits until the MSB\n");
 
 
   return 0;
