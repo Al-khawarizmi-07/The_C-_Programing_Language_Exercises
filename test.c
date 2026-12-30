@@ -598,7 +598,7 @@ int main() {
   printf("copy the all bits value from Narrower to Wider by beggening from LSB then add 1 for the rest bits until the MSB\n");
 
 
-  addTabs(5)
+  addTabs(5);
   printf("-Wider to Narrower:\n");
   addTabs(6);
   printf("-Positive Values (MSB equal 0)\n");
@@ -686,6 +686,59 @@ int main() {
   addTabs(8);
   printf("Copy the lowest N bits starting from the LSB and drop everything above the new MSB (truncation).\n");
 
+
+  
+  addTabs(3);
+  printf("From unsigned to signed:\n");
+  
+  addTabs(4);
+  printf("-Same szie:\n");
+  
+  addTabs(5);
+  printf("-Positive Values (MSB equal 0):\n");
+  addTabs(6);
+  printf("- unsigned char to char:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned short int to short int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned int to int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned long int  to long int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned long long int to long long int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+
+  addTabs(5);
+  printf("-Negative Values (MSB equal 1):\n");
+  addTabs(6);
+  printf("- unsigned char to char:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned short int to short int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned int to int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned long int  to long int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
+  addTabs(6);
+  printf("- unsigned long long int to long long int:\n");
+  addTabs(7);
+  printf(">only copy the bits to the other variables\n");
 
 
 
